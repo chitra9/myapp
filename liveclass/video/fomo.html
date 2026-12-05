@@ -1,0 +1,99 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+:root{--bg:#06251c;--gold:#e9c46a;--gold2:#c9972f;--text:#f6f1e1;--muted:#b9c9bf;--line:rgba(233,196,106,.45)}
+*{box-sizing:border-box;margin:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--bg)}
+#bg{position:absolute;inset:0}
+.scene{position:absolute;inset:0;padding:150px 80px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;opacity:0;color:var(--text);font:44px/1.35 system-ui,"Segoe UI",Roboto,sans-serif}
+.it{opacity:0}
+h1,h2,.serif{font-family:Georgia,"Times New Roman",serif;color:var(--gold)}
+.big{font-size:150px;line-height:1.0;font-family:Georgia,serif;color:var(--gold)}
+.mid{font-size:92px;line-height:1.1;font-family:Georgia,serif;color:var(--gold)}
+.tag{display:inline-block;background:linear-gradient(135deg,#f3d98b,var(--gold2));color:#1a1405;font-weight:800;padding:14px 38px;border-radius:99px;font-size:34px;letter-spacing:.06em}
+.sub{font-family:Georgia,serif;font-size:56px;margin-top:30px}
+.muted{color:var(--muted)}
+.card{border:2px solid var(--line);border-radius:36px;padding:44px 50px;background:linear-gradient(160deg,#0d3a2c,#0a3327);width:100%;margin:16px 0}
+.card h3{font-family:Georgia,serif;color:var(--gold);font-size:76px}
+.card p{color:var(--muted);font-size:42px;margin-top:8px}
+.q{font-size:54px;line-height:1.35;font-style:italic}
+.who{color:var(--gold);font-size:42px;margin-top:34px;font-style:normal;font-weight:700}
+.chk{display:flex;gap:26px;align-items:center;text-align:left;width:100%;font-size:56px;padding:22px 0}
+.chk i{font-style:normal;color:#1a1405;background:linear-gradient(135deg,#f3d98b,var(--gold2));width:70px;height:70px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;flex:none}
+.photo{width:420px;height:560px;border-radius:36px;border:3px solid var(--line);overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+.photo img{width:100%;height:100%;object-fit:cover}
+.facts{display:flex;gap:18px;width:100%;margin-top:34px}
+.facts div{flex:1;border:2px solid var(--line);border-radius:26px;padding:18px 20px;background:rgba(255,255,255,.04)}
+.facts b{display:block;color:var(--gold);font-size:26px;letter-spacing:.14em}
+.facts span{font-size:40px;font-weight:700}
+.btn{display:inline-block;background:linear-gradient(135deg,#f3d98b,var(--gold2));color:#1a1405;font-weight:800;padding:34px 80px;border-radius:99px;font-size:62px;margin-top:40px}
+.price{font-family:Georgia,serif;color:var(--gold);font-size:150px;line-height:1}
+.sp{position:absolute;width:14px;height:14px;border-radius:50%;background:var(--gold);box-shadow:0 0 20px 6px rgba(233,196,106,.6)}
+.ft{position:absolute;bottom:70px;left:0;right:0;text-align:center;color:var(--gold);font-family:Georgia,serif;font-size:34px;opacity:.9}
+.bar{position:absolute;top:0;left:0;height:8px;background:linear-gradient(90deg,var(--gold2),#f3d98b)}
+</style></head><body>
+<canvas id="bg" width="1080" height="1920"></canvas>
+<div id="sparks"></div>
+
+
+<div class="scene" data-s="0" data-e="4">
+ <div class="muted it" data-d=".1" style="font-size:50px">Last time</div>
+ <div class="big it" data-d=".4" style="font-size:280px"><span class="cu" data-to="55" data-d=".5">0</span>+</div>
+ <div class="serif it" data-d="1.4" style="font-size:66px">people were there <span style="color:#ff6b5e">LIVE</span></div>
+</div>
+<div class="scene" data-s="4" data-e="9">
+ <div class="q it" data-d=".2" style="font-size:62px">“The prompts are so apt. I could prepare slides thru these prompts!! Wow I’m loving it.”</div>
+ <div class="who it" data-d="1.2">Priyansha Shankar · NC Member</div>
+ <div class="it" data-d="2.4" style="margin-top:50px;font-size:54px">They walked out with <b style="color:var(--gold)">slides built in minutes</b>.</div>
+</div>
+<div class="scene" data-s="9" data-e="14">
+ <div class="it" data-d=".2" style="font-size:56px">Many who couldn’t make it live said:</div>
+ <div class="q it" data-d="1.2" style="font-size:72px;margin-top:40px;color:var(--gold)">“I’ll watch the recording.”</div>
+ <div class="it" data-d="2.8" style="margin-top:50px;font-size:60px">…and asked for the YouTube link. 👀</div>
+</div>
+<div class="scene" data-s="14" data-e="19">
+ <div class="it shk" data-d=".2" style="font-size:150px">⏳</div>
+ <div class="mid it" data-d=".7" style="margin-top:20px;color:var(--text)">Watching later<br><span style="color:#ff6b5e">isn’t the same.</span></div>
+ <div class="it" data-d="2.2" style="font-size:52px;margin-top:40px" >The live session is <b style="color:var(--gold)">interactive &amp; hands-on</b>.</div>
+</div>
+<div class="scene" data-s="19" data-e="24">
+ <div class="tag it" data-d=".1" style="background:linear-gradient(135deg,#ff8a7d,#b3261e);color:#fff">THE WORKSHOP IS BACK · LIVE THIS SATURDAY</div>
+ <div class="big it" data-d=".6" style="margin-top:40px">Beyond<br>PowerPoint</div>
+ <div class="sub it" data-d="1.4">with <span style="color:var(--gold)">much more content</span></div>
+ <div class="muted it" data-d="2.4" style="font-size:46px;margin-top:20px">🎥 Recording + 📄 Prompt handout included</div>
+</div>
+<div class="scene" data-s="24" data-e="32.1">
+ <div class="tag it shk" data-d=".1" style="background:linear-gradient(135deg,#ff8a7d,#b3261e);color:#fff">DON’T MISS IT THIS TIME</div>
+ <div class="photo it" data-d=".5" style="margin-top:40px"><img src="chitra.jpg"></div>
+ <div class="facts it" data-d="1"><div><b>DATE</b><span>Sat, 12 Dec</span></div><div><b>TIME</b><span>2–5 PM IST</span></div></div>
+ <div class="it" data-d="1.5" style="margin-top:24px"><span class="price">₹499</span> <span class="muted" style="font-size:46px">+ GST</span></div>
+ <div class="btn it pulse" data-d="2">ENROLL NOW →</div>
+ <div class="muted it" data-d="2.6" style="margin-top:30px;font-size:38px">Live on Zoom · Link in description</div>
+</div>
+<div class="ft">Networking Circles (NC) · Beyond PowerPoint</div>
+<div class="bar" id="bar"></div>
+
+<script>
+const ease=x=>1-Math.pow(1-x,3),cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const cv=document.getElementById('bg'),cx=cv.getContext('2d');
+const sp=[];const sc=document.getElementById('sparks');
+for(let i=0;i<26;i++){const d=document.createElement('i');d.className='sp';sc.appendChild(d);sp.push({d,x:Math.random()*1080,y:Math.random()*1920,ph:Math.random()*6.28,sp:20+Math.random()*40})}
+const scenes=[...document.querySelectorAll('.scene')];
+function render(t){
+ // background
+ const g=cx.createRadialGradient(540+Math.sin(t/4)*300,300+Math.cos(t/5)*200,50,540,700,1700);
+ g.addColorStop(0,'#10503c');g.addColorStop(.5,'#083226');g.addColorStop(1,'#041a13');
+ cx.fillStyle=g;cx.fillRect(0,0,1080,1920);
+ sp.forEach(s=>{const y=(s.y-t*s.sp+3840)%1920;s.d.style.transform=`translate(${s.x+Math.sin(t+s.ph)*30}px,${y}px)`;s.d.style.opacity=.15+.5*Math.abs(Math.sin(t*.8+s.ph))});
+ scenes.forEach(sc=>{
+  const s=+sc.dataset.s,e=+sc.dataset.e,l=t-s,dur=e-s;
+  let o=0;if(l>=0&&l<dur)o=Math.min(cl(l/.4),cl((dur-l)/.4));
+  sc.style.opacity=o;sc.style.visibility=o>0?'visible':'hidden';
+  if(o>0){
+   sc.querySelectorAll('.it').forEach(it=>{const p=ease(cl((l-(+it.dataset.d))/.6));it.style.opacity=p;
+     let tr=`translateY(${(1-p)*50}px)`;if(it.classList.contains('shk'))tr+=` translateX(${Math.sin(t*38)*6*(p)}px) rotate(${Math.sin(t*9)*3}deg)`;if(it.classList.contains('pulse'))tr+=` scale(${1+.04*Math.sin(t*6)})`;it.style.transform=tr});
+   sc.querySelectorAll('.cu').forEach(c=>{const k=ease(cl((l-(+c.dataset.d))/1.5));c.textContent=Math.round(+c.dataset.to*k)});
+  }
+ });
+ document.getElementById('bar').style.width=(t/32*1080)+'px';
+}
+window.render=render;render(0);
+</script></body></html>
