@@ -6,7 +6,7 @@ canvas{position:absolute;inset:0}
 #stage{position:absolute;inset:0;will-change:transform}
 .scene{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:0 60px;visibility:hidden;color:var(--text);font-family:system-ui,"Segoe UI",Roboto,Arial,sans-serif;font-weight:900;text-transform:uppercase}
 .w{opacity:0;display:block;white-space:nowrap;line-height:1.02;letter-spacing:-.01em}
-.rep{font-size:104px!important;position:absolute;left:60px;right:60px;top:50%;margin-top:-170px}
+.rep{font-size:104px!important;white-space:normal!important;position:absolute;left:60px;right:60px;top:50%;margin-top:-190px}
 .g{color:var(--gold)}.r{color:var(--red)}
 .xl{font-size:250px}.l{font-size:132px}.m{font-size:104px}.s{font-size:70px}.xs{font-size:46px;font-weight:700;letter-spacing:.06em}
 .ser{font-family:Georgia,"Times New Roman",serif;text-transform:none;font-weight:700}
@@ -14,7 +14,7 @@ canvas{position:absolute;inset:0}
 .photo img{width:100%;height:100%;object-fit:cover;object-position:50% 25%}
 .btn{display:inline-block;background:linear-gradient(135deg,#f3d98b,var(--gold2));color:#1a1405;padding:34px 80px;border-radius:99px;font-size:70px;box-shadow:0 0 60px rgba(233,196,106,.7)}
 .chk{white-space:normal;display:flex;align-items:center;gap:30px;text-align:left}
-.chk i{font-style:normal;background:linear-gradient(135deg,#f3d98b,var(--gold2));color:#1a1405;width:84px;height:84px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex:none;font-size:52px}
+.chk{font-size:76px!important}.chk span{white-space:nowrap}.chk i{width:72px!important;height:72px!important;font-size:44px!important;font-style:normal;background:linear-gradient(135deg,#f3d98b,var(--gold2));color:#1a1405;width:84px;height:84px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex:none;font-size:52px}
 #flash{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none}
 #vig{position:absolute;inset:0;background:radial-gradient(ellipse at center,transparent 55%,rgba(0,0,0,.55));pointer-events:none}
 #ft{position:absolute;bottom:56px;left:0;right:0;text-align:center;color:var(--gold);font:700 30px Georgia,serif;opacity:.8;letter-spacing:.04em}
@@ -25,7 +25,7 @@ canvas{position:absolute;inset:0}
 <div class="scene" data-s="0" data-e="3.75">
  <div class="w xs g" data-b="0">Last live masterclass</div>
  <div class="w xl g" data-b="1" data-fx="1" style="margin:10px 0"><span class="cu" data-b="1">0</span>+</div>
- <div class="w m" data-b="3" data-fx="1" style="font-size:90px">people joined <span class="r">LIVE</span></div>
+ <div class="w m" data-b="3" data-fx="1" style="font-size:80px">people joined <span class="r">LIVE</span></div>
  <div class="w s" data-b="5.5">and they loved it 🔥</div>
 </div>
 
@@ -40,15 +40,15 @@ canvas{position:absolute;inset:0}
 <div class="scene" data-s="7.5" data-e="11.25">
  <div class="w photo" data-b="0" data-fx="1" style="margin-bottom:40px"><img src="chitra.jpg"></div>
  <div class="w l g" data-b="1" data-fx="1">Beyond</div>
- <div class="w l" data-b="2" data-fx="1">PowerPoint</div>
- <div class="w s ser" data-b="4" style="margin-top:34px">Create Stunning Presentations with AI</div>
+ <div class="w l" data-b="2" data-fx="1" style="font-size:112px">PowerPoint</div>
+ <div class="w s ser" data-b="4" style="margin-top:34px;font-size:52px">Create Stunning Presentations with AI</div>
  <div class="w xs" data-b="6" style="margin-top:20px">with <span class="g">Chitra Vasvani</span></div>
 </div>
 
 <div class="scene" data-s="11.25" data-e="15">
  <div class="w xs" data-b="0" style="margin-bottom:30px">Learn the AI tools</div>
  <div class="w xl g" data-b="0.5" data-fx="1" style="font-size:190px">Gamma</div>
- <div class="w xl" data-b="2" data-fx="1" style="font-size:128px;color:#7be0c3">NotebookLM</div>
+ <div class="w xl" data-b="2" data-fx="1" style="font-size:108px;color:#7be0c3">NotebookLM</div>
  <div class="w xl" data-b="4" data-fx="1" style="font-size:190px;color:#ff7bd0">Canva</div>
  <div class="w m g" data-b="6" data-fx="1" style="margin-top:20px">+ many more</div>
 </div>
@@ -56,9 +56,9 @@ canvas{position:absolute;inset:0}
 <div class="scene" data-s="15" data-e="18.75">
  <div class="w xs g" data-b="0" style="position:absolute;top:360px;left:0;right:0">What NC members said</div>
  <div class="w rep l g" data-b="0" data-u="2" data-fx="1">“Phenomenal”</div>
- <div class="w rep l" data-b="2" data-u="4" data-fx="1">“A masterpiece”</div>
- <div class="w rep l g" data-b="4" data-u="6" data-fx="1" style="font-size:104px">“Grandmaster class”</div>
- <div class="w rep m" data-b="6" data-u="8" data-fx="1">“Wow, I’m loving it!”</div>
+ <div class="w rep l" data-b="2" data-u="4" data-fx="1" style="font-size:92px!important">“A masterpiece”</div>
+ <div class="w rep l g" data-b="4" data-u="6" data-fx="1" style="font-size:90px!important">“Grandmaster<br>class”</div>
+ <div class="w rep m" data-b="6" data-u="8" data-fx="1" style="font-size:118px!important">“Wow, I’m<br>loving it!”</div>
  <div class="w xs" data-b="0" data-u="2" style="position:absolute;top:1330px;left:0;right:0">Jvaleen Kaur Sethi · NC Member</div>
  <div class="w xs" data-b="2" data-u="4" style="position:absolute;top:1330px;left:0;right:0">Kinjal Gala · NC Member</div>
  <div class="w xs" data-b="4" data-u="6" style="position:absolute;top:1330px;left:0;right:0">Satish Ramanan · NC Member</div>
@@ -67,7 +67,7 @@ canvas{position:absolute;inset:0}
 
 <div class="scene" data-s="18.75" data-e="22.5">
  <div class="w s g" data-b="0" style="margin-bottom:46px">What you get</div>
- <div class="w m chk" data-b="0.5" data-fx="1"><i>✓</i><span>Much more content</span></div>
+ <div class="w m chk" data-b="0.5" data-fx="1"><i>✓</i><span>Much more<br>content</span></div>
  <div class="w m chk" data-b="2" data-fx="1" style="margin-top:26px"><i>✓</i><span>3 hrs live</span></div>
  <div class="w m chk" data-b="4" data-fx="1" style="margin-top:26px"><i>✓</i><span>Recording<br>included</span></div>
  <div class="w m chk" data-b="6" data-fx="1" style="margin-top:26px"><i>✓</i><span>Prompt handout</span></div>
