@@ -1,0 +1,155 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+:root{--gold:#e9c46a;--gold2:#c9972f;--red:#ff4d3d;--text:#f6f1e1}
+*{box-sizing:border-box;margin:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#041a13}
+canvas{position:absolute;inset:0}
+#stage{position:absolute;inset:0;will-change:transform}
+.scene{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:0 60px;visibility:hidden;color:var(--text);font-family:system-ui,"Segoe UI",Roboto,Arial,sans-serif;font-weight:900;text-transform:uppercase}
+.w{opacity:0;display:block;white-space:nowrap;line-height:1.02;letter-spacing:-.01em}
+.rep{font-size:104px!important;position:absolute;left:60px;right:60px;top:50%;margin-top:-170px}
+.g{color:var(--gold)}.r{color:var(--red)}
+.xl{font-size:250px}.l{font-size:132px}.m{font-size:104px}.s{font-size:70px}.xs{font-size:46px;font-weight:700;letter-spacing:.06em}
+.ser{font-family:Georgia,"Times New Roman",serif;text-transform:none;font-weight:700}
+.photo{width:380px;height:380px;border-radius:50%;border:6px solid var(--gold);overflow:hidden;box-shadow:0 0 80px rgba(233,196,106,.6)}
+.photo img{width:100%;height:100%;object-fit:cover;object-position:50% 25%}
+.btn{display:inline-block;background:linear-gradient(135deg,#f3d98b,var(--gold2));color:#1a1405;padding:34px 80px;border-radius:99px;font-size:70px;box-shadow:0 0 60px rgba(233,196,106,.7)}
+.chk{white-space:normal;display:flex;align-items:center;gap:30px;text-align:left}
+.chk i{font-style:normal;background:linear-gradient(135deg,#f3d98b,var(--gold2));color:#1a1405;width:84px;height:84px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex:none;font-size:52px}
+#flash{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none}
+#vig{position:absolute;inset:0;background:radial-gradient(ellipse at center,transparent 55%,rgba(0,0,0,.55));pointer-events:none}
+#ft{position:absolute;bottom:56px;left:0;right:0;text-align:center;color:var(--gold);font:700 30px Georgia,serif;opacity:.8;letter-spacing:.04em}
+</style></head><body>
+<canvas id="bg" width="1080" height="1920"></canvas>
+<div id="stage">
+
+<div class="scene" data-s="0" data-e="3.75">
+ <div class="w xs g" data-b="0">Last live masterclass</div>
+ <div class="w xl g" data-b="1" data-fx="1" style="margin:10px 0"><span class="cu" data-b="1">0</span>+</div>
+ <div class="w m" data-b="3" data-fx="1" style="font-size:90px">people joined <span class="r">LIVE</span></div>
+ <div class="w s" data-b="5.5">and they loved it 🔥</div>
+</div>
+
+<div class="scene" data-s="3.75" data-e="7.5">
+ <div class="w l" data-b="0" data-fx="1">The</div>
+ <div class="w l g" data-b="1" data-fx="1">Workshop</div>
+ <div class="w l" data-b="3" data-fx="1">Is</div>
+ <div class="w xl r" data-b="4" data-fx="2">BACK!</div>
+ <div class="w s" data-b="5.5" style="margin-top:20px">This Saturday · <span class="g">Live</span></div>
+</div>
+
+<div class="scene" data-s="7.5" data-e="11.25">
+ <div class="w photo" data-b="0" data-fx="1" style="margin-bottom:40px"><img src="chitra.jpg"></div>
+ <div class="w l g" data-b="1" data-fx="1">Beyond</div>
+ <div class="w l" data-b="2" data-fx="1">PowerPoint</div>
+ <div class="w s ser" data-b="4" style="margin-top:34px">Create Stunning Presentations with AI</div>
+ <div class="w xs" data-b="6" style="margin-top:20px">with <span class="g">Chitra Vasvani</span></div>
+</div>
+
+<div class="scene" data-s="11.25" data-e="15">
+ <div class="w xs" data-b="0" style="margin-bottom:30px">Learn the AI tools</div>
+ <div class="w xl g" data-b="0.5" data-fx="1" style="font-size:190px">Gamma</div>
+ <div class="w xl" data-b="2" data-fx="1" style="font-size:128px;color:#7be0c3">NotebookLM</div>
+ <div class="w xl" data-b="4" data-fx="1" style="font-size:190px;color:#ff7bd0">Canva</div>
+ <div class="w m g" data-b="6" data-fx="1" style="margin-top:20px">+ many more</div>
+</div>
+
+<div class="scene" data-s="15" data-e="18.75">
+ <div class="w xs g" data-b="0" style="position:absolute;top:360px;left:0;right:0">What NC members said</div>
+ <div class="w rep l g" data-b="0" data-u="2" data-fx="1">“Phenomenal”</div>
+ <div class="w rep l" data-b="2" data-u="4" data-fx="1">“A masterpiece”</div>
+ <div class="w rep l g" data-b="4" data-u="6" data-fx="1" style="font-size:104px">“Grandmaster class”</div>
+ <div class="w rep m" data-b="6" data-u="8" data-fx="1">“Wow, I’m loving it!”</div>
+ <div class="w xs" data-b="0" data-u="2" style="position:absolute;top:1330px;left:0;right:0">Jvaleen Kaur Sethi · NC Member</div>
+ <div class="w xs" data-b="2" data-u="4" style="position:absolute;top:1330px;left:0;right:0">Kinjal Gala · NC Member</div>
+ <div class="w xs" data-b="4" data-u="6" style="position:absolute;top:1330px;left:0;right:0">Satish Ramanan · NC Member</div>
+ <div class="w xs" data-b="6" data-u="8" style="position:absolute;top:1330px;left:0;right:0">Priyansha Shankar · NC Member</div>
+</div>
+
+<div class="scene" data-s="18.75" data-e="22.5">
+ <div class="w s g" data-b="0" style="margin-bottom:46px">What you get</div>
+ <div class="w m chk" data-b="0.5" data-fx="1"><i>✓</i><span>Much more content</span></div>
+ <div class="w m chk" data-b="2" data-fx="1" style="margin-top:26px"><i>✓</i><span>3 hrs live</span></div>
+ <div class="w m chk" data-b="4" data-fx="1" style="margin-top:26px"><i>✓</i><span>Recording<br>included</span></div>
+ <div class="w m chk" data-b="6" data-fx="1" style="margin-top:26px"><i>✓</i><span>Prompt handout</span></div>
+</div>
+
+<div class="scene" data-s="22.5" data-e="26.25">
+ <div class="w xl" data-b="0" data-fx="1" style="font-size:150px">Sat 12 Dec</div>
+ <div class="w l g" data-b="2" data-fx="1">2–5 PM IST</div>
+ <div class="w xl g" data-b="4" data-fx="2" style="margin-top:20px;font-size:230px">₹499</div>
+ <div class="w s" data-b="5" style="margin-top:-6px">+ GST · live on Zoom</div>
+</div>
+
+<div class="scene" data-s="26.25" data-e="32.1">
+ <div class="w photo" data-b="0" data-fx="2" style="margin-bottom:36px"><img src="chitra.jpg"></div>
+ <div class="w l r" data-b="1" data-fx="1" style="font-size:112px">Don’t miss it</div>
+ <div class="w l g" data-b="2" data-fx="1" style="font-size:112px;margin-bottom:34px">this time</div>
+ <div class="w btn pulse" data-b="3" data-fx="1">ENROLL NOW →</div>
+ <div class="w xs" data-b="5" style="margin-top:34px">Link in description</div>
+</div>
+
+</div>
+<div id="vig"></div><div id="flash"></div>
+<div id="ft">Networking Circles (NC) · Beyond PowerPoint</div>
+<script>
+const BPM=128,BEAT=60/BPM,BAR=BEAT*4;
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const backOut=x=>{const c1=1.9,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
+const cv=document.getElementById('bg'),cx=cv.getContext('2d');
+const scenes=[...document.querySelectorAll('.scene')];
+const stage=document.getElementById('stage'),flash=document.getElementById('flash');
+// fx events
+const ev=[];scenes.forEach(sc=>{sc.querySelectorAll('[data-fx]').forEach(w=>ev.push({t:+sc.dataset.s+(+w.dataset.b)*BEAT,k:+w.dataset.fx}))});
+const kickOn=t=>{const b=Math.floor(t/BAR);return (b>=2&&b<12)||b>=14};
+function rnd(i){const x=Math.sin(i*127.1)*43758.5453;return x-Math.floor(x)}
+function bg(t){
+ const ph=(t%BEAT)/BEAT,kp=kickOn(t)?Math.exp(-ph*6):0;
+ const g=cx.createRadialGradient(540,900,50,540,900,1300);
+ g.addColorStop(0,`rgb(${16+kp*30|0},${80+kp*35|0},${60+kp*20|0})`);g.addColorStop(.55,'#07281e');g.addColorStop(1,'#031510');
+ cx.fillStyle=g;cx.fillRect(0,0,1080,1920);
+ // perspective grid
+ cx.save();cx.strokeStyle=`rgba(233,196,106,${.18+kp*.25})`;cx.lineWidth=2;
+ const hy=1150,sp=(t*2.2)%1;
+ for(let i=0;i<14;i++){const z=(i+sp)/14,y=hy+Math.pow(z,2.2)*800;cx.beginPath();cx.moveTo(0,y);cx.lineTo(1080,y);cx.stroke()}
+ for(let i=-10;i<=10;i++){cx.beginPath();cx.moveTo(540+i*40,hy);cx.lineTo(540+i*340,1920);cx.stroke()}
+ cx.restore();
+ // floating particles
+ for(let i=0;i<50;i++){const x=rnd(i)*1080+Math.sin(t*.7+i)*30,y=(rnd(i+99)*1920-t*(40+rnd(i+5)*80)+3840)%1920,a=.2+.5*Math.abs(Math.sin(t*1.3+i));
+  cx.fillStyle=`rgba(233,196,106,${a})`;cx.beginPath();cx.arc(x,y,2+rnd(i+7)*4,0,6.28);cx.fill()}
+ // rings + bursts
+ ev.forEach(e=>{const d=t-e.t;if(d<0||d>1.1)return;
+  const r=d*1500*(e.k==2?1.3:1);cx.strokeStyle=`rgba(233,196,106,${(1-d/1.1)*.8})`;cx.lineWidth=14*(1-d/1.1)+2;
+  cx.beginPath();cx.arc(540,930,r,0,6.28);cx.stroke();
+  if(e.k==2){cx.strokeStyle=`rgba(255,77,61,${(1-d/1.1)*.7})`;cx.beginPath();cx.arc(540,930,r*.7,0,6.28);cx.stroke();
+   for(let i=0;i<50;i++){const a=rnd(i+e.t*10)*6.28,v=300+rnd(i+3)*900,px=540+Math.cos(a)*v*d,py=930+Math.sin(a)*v*d+600*d*d;
+    cx.fillStyle=`rgba(255,${180+rnd(i)*70|0},90,${1-d/1.1})`;cx.fillRect(px,py,10,10)}}
+ });
+}
+function render(t){
+ bg(t);
+ const ph=(t%BEAT)/BEAT,kp=kickOn(t)?Math.exp(-ph*7):0;
+ // big hit shake
+ let sh=0;ev.forEach(e=>{if(e.k==2){const d=t-e.t;if(d>=0&&d<.4)sh=Math.max(sh,(1-d/.4))}});
+ stage.style.transform=`translate(${Math.sin(t*90)*16*sh}px,${Math.cos(t*77)*16*sh}px) scale(${1+.03*kp+.04*sh})`;
+ // flash on scene cuts & beat
+ let fl=0;scenes.forEach(sc=>{const d=t-(+sc.dataset.s);if(d>=0&&d<.25)fl=Math.max(fl,(1-d/.25)*.18)});
+ ev.forEach(e=>{if(e.k==2){const d=t-e.t;if(d>=0&&d<.2)fl=Math.max(fl,(1-d/.2)*.15)}});
+ flash.style.opacity=fl;
+ scenes.forEach(sc=>{const s=+sc.dataset.s,e=+sc.dataset.e,l=t-s,on=t>=s&&t<e;
+  sc.style.visibility=on?'visible':'hidden';if(!on)return;
+  sc.querySelectorAll('.w').forEach(w=>{
+   const ts=(+w.dataset.b)*BEAT,tu=w.dataset.u?(+w.dataset.u)*BEAT:1e9,d=l-ts;
+   if(d<0||l>=tu){w.style.opacity=0;return}
+   const p=cl(d/.24),sc2=.55+.45*backOut(p)+(w.dataset.fx?0:0);
+   let tr=`scale(${.7+.3*backOut(p)})`;
+   if(w.classList.contains('pulse'))tr+=` scale(${1+.05*Math.sin(t*14)})`;
+   w.style.opacity=Math.min(1,p*5);w.style.transform=tr;
+   const ca=(w.dataset.fx?(1-cl(d/.3))*10:0);
+   if(!w.classList.contains('photo')&&!w.classList.contains('btn'))w.style.textShadow=ca>0.5?`${ca}px 0 rgba(255,60,60,.8),${-ca}px 0 rgba(60,220,255,.8)`:'0 6px 30px rgba(0,0,0,.45)';
+   if(w.dataset.u&&d>.001&&(tu-l)<.06)w.style.opacity=0;
+  });
+  sc.querySelectorAll('.cu').forEach(c=>{const d=l-(+c.dataset.b)*BEAT;c.textContent=Math.round(55*(1-Math.pow(1-cl(d/1.2),3)))});
+ });
+}
+window.render=render;render(0);
+</script></body></html>
