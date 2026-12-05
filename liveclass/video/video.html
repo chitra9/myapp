@@ -1,0 +1,113 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+:root{--bg:#06251c;--gold:#e9c46a;--gold2:#c9972f;--text:#f6f1e1;--muted:#b9c9bf;--line:rgba(233,196,106,.45)}
+*{box-sizing:border-box;margin:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--bg)}
+#bg{position:absolute;inset:0}
+.scene{position:absolute;inset:0;padding:150px 80px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;opacity:0;color:var(--text);font:44px/1.35 system-ui,"Segoe UI",Roboto,sans-serif}
+.it{opacity:0}
+h1,h2,.serif{font-family:Georgia,"Times New Roman",serif;color:var(--gold)}
+.big{font-size:150px;line-height:1.0;font-family:Georgia,serif;color:var(--gold)}
+.mid{font-size:92px;line-height:1.1;font-family:Georgia,serif;color:var(--gold)}
+.tag{display:inline-block;background:linear-gradient(135deg,#f3d98b,var(--gold2));color:#1a1405;font-weight:800;padding:14px 38px;border-radius:99px;font-size:34px;letter-spacing:.06em}
+.sub{font-family:Georgia,serif;font-size:56px;margin-top:30px}
+.muted{color:var(--muted)}
+.card{border:2px solid var(--line);border-radius:36px;padding:44px 50px;background:linear-gradient(160deg,#0d3a2c,#0a3327);width:100%;margin:16px 0}
+.card h3{font-family:Georgia,serif;color:var(--gold);font-size:76px}
+.card p{color:var(--muted);font-size:42px;margin-top:8px}
+.q{font-size:54px;line-height:1.35;font-style:italic}
+.who{color:var(--gold);font-size:42px;margin-top:34px;font-style:normal;font-weight:700}
+.chk{display:flex;gap:26px;align-items:center;text-align:left;width:100%;font-size:56px;padding:22px 0}
+.chk i{font-style:normal;color:#1a1405;background:linear-gradient(135deg,#f3d98b,var(--gold2));width:70px;height:70px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;flex:none}
+.photo{width:420px;height:560px;border-radius:36px;border:3px solid var(--line);overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+.photo img{width:100%;height:100%;object-fit:cover}
+.facts{display:flex;gap:18px;width:100%;margin-top:34px}
+.facts div{flex:1;border:2px solid var(--line);border-radius:26px;padding:18px 20px;background:rgba(255,255,255,.04)}
+.facts b{display:block;color:var(--gold);font-size:26px;letter-spacing:.14em}
+.facts span{font-size:40px;font-weight:700}
+.btn{display:inline-block;background:linear-gradient(135deg,#f3d98b,var(--gold2));color:#1a1405;font-weight:800;padding:34px 80px;border-radius:99px;font-size:62px;margin-top:40px}
+.price{font-family:Georgia,serif;color:var(--gold);font-size:150px;line-height:1}
+.sp{position:absolute;width:14px;height:14px;border-radius:50%;background:var(--gold);box-shadow:0 0 20px 6px rgba(233,196,106,.6)}
+.ft{position:absolute;bottom:70px;left:0;right:0;text-align:center;color:var(--gold);font-family:Georgia,serif;font-size:34px;opacity:.9}
+.bar{position:absolute;top:0;left:0;height:8px;background:linear-gradient(90deg,var(--gold2),#f3d98b)}
+</style></head><body>
+<canvas id="bg" width="1080" height="1920"></canvas>
+<div id="sparks"></div>
+
+<div class="scene" data-s="0" data-e="5">
+ <div class="mid it" data-d=".2" style="color:var(--text)">Still making<br>boring slides?</div>
+ <div class="it" data-d="1.6" style="font-size:150px;margin-top:40px">😴</div>
+ <div class="serif it" data-d="3" style="font-size:64px;margin-top:30px">There’s a better way.</div>
+</div>
+
+<div class="scene" data-s="5" data-e="11">
+ <div class="tag it" data-d=".2">LIVE CLASS · REPEAT BY POPULAR DEMAND</div>
+ <div class="big it" data-d=".7" style="margin-top:50px">Beyond<br>PowerPoint</div>
+ <div class="sub it" data-d="1.5">Create Stunning Presentations with AI</div>
+ <div class="muted it" data-d="2.5" style="margin-top:34px;font-size:46px">with <span style="color:var(--gold);font-family:Georgia,serif">Chitra Vasvani</span></div>
+</div>
+
+<div class="scene" data-s="11" data-e="17">
+ <div class="muted it" data-d=".2" style="font-size:48px">Our last live masterclass</div>
+ <div class="big it" data-d=".5" style="margin-top:20px;font-size:260px"><span class="cu" data-to="55" data-d="0.6">0</span>+</div>
+ <div class="serif it" data-d="1.2" style="font-size:64px">people joined live</div>
+ <div class="it" data-d="2.6" style="margin-top:60px;font-size:54px;line-height:1.4">After the grand success,<br>we’re repeating it <b style="color:var(--gold)">LIVE</b><br>with <b style="color:var(--gold)">much more content</b>.</div>
+</div>
+
+<div class="scene" data-s="17" data-e="30">
+ <h2 class="mid it" data-d=".1" style="font-size:80px;margin-bottom:20px">What you’ll learn</h2>
+ <div class="card it" data-d="1"><h3>Gamma</h3><p>Turn your ideas into beautiful, professional presentations in minutes.</p></div>
+ <div class="card it" data-d="3.4"><h3>NotebookLM</h3><p>Turn long documents into clear summaries, insights and presentation-ready content.</p></div>
+ <div class="card it" data-d="5.8"><h3>Canva</h3><p>Design visually stunning, branded slides and infographics with AI.</p></div>
+ <div class="card it" data-d="8.2"><h3>+ Many more AI tools</h3><p>Visuals, diagrams, flowcharts, content and productivity.</p></div>
+</div>
+
+<div class="scene" data-s="30" data-e="34.5"><div class="tag it" data-d="0">WHAT NC MEMBERS SAID</div><div class="q it" data-d=".4" style="margin-top:60px">“Chitra, today’s session was absolutely phenomenal! Your explanations were so clear and easy to follow.”</div><div class="who it" data-d="1.4">Jvaleen Kaur Sethi · NC Member</div></div>
+<div class="scene" data-s="34.5" data-e="39"><div class="tag it" data-d="0">WHAT NC MEMBERS SAID</div><div class="q it" data-d=".4" style="margin-top:60px">“A truly GRANDMASTER Class on building presentations using AI!! Hats off to you for your patience and perseverance.”</div><div class="who it" data-d="1.4">Satish Ramanan · NC Member</div></div>
+<div class="scene" data-s="39" data-e="43.5"><div class="tag it" data-d="0">WHAT NC MEMBERS SAID</div><div class="q it" data-d=".4" style="margin-top:60px">“The prompts are so apt. I could prepare slides thru these prompts!! Wow I’m loving it.”</div><div class="who it" data-d="1.4">Priyansha Shankar · NC Member</div></div>
+<div class="scene" data-s="43.5" data-e="48"><div class="tag it" data-d="0">WHAT NC MEMBERS SAID</div><div class="q it" data-d=".4" style="margin-top:60px">“I got to know professional prompts to create a presentation within few minutes.”</div><div class="who it" data-d="1.4">Ashutosh Gaikwad · NC Member</div></div>
+
+<div class="scene" data-s="48" data-e="54">
+ <h2 class="mid it" data-d=".1" style="font-size:84px;margin-bottom:30px">What you get</h2>
+ <div class="chk it" data-d=".6"><i>✓</i><span>Much more content</span></div>
+ <div class="chk it" data-d="1.6"><i>✓</i><span>3 hours live &amp; hands-on</span></div>
+ <div class="chk it" data-d="2.6"><i>✓</i><span>Recording included</span></div>
+ <div class="chk it" data-d="3.6"><i>✓</i><span>Handout of prompts</span></div>
+</div>
+
+<div class="scene" data-s="54" data-e="60.1">
+ <div class="photo it" data-d=".1"><img src="chitra.jpg"></div>
+ <div class="facts it" data-d=".6"><div><b>DATE</b><span>Sat, 12 Dec</span></div><div><b>TIME</b><span>2–5 PM IST</span></div></div>
+ <div class="it" data-d="1.1" style="margin-top:24px"><span class="price">₹499</span> <span class="muted" style="font-size:46px">+ GST</span></div>
+ <div class="btn it pulse" data-d="1.6">ENROLL NOW →</div>
+ <div class="muted it" data-d="2.2" style="margin-top:30px;font-size:38px">Live on Zoom · Link in description</div>
+</div>
+
+<div class="ft">Networking Circles (NC) · Beyond PowerPoint</div>
+<div class="bar" id="bar"></div>
+
+<script>
+const ease=x=>1-Math.pow(1-x,3),cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const cv=document.getElementById('bg'),cx=cv.getContext('2d');
+const sp=[];const sc=document.getElementById('sparks');
+for(let i=0;i<26;i++){const d=document.createElement('i');d.className='sp';sc.appendChild(d);sp.push({d,x:Math.random()*1080,y:Math.random()*1920,ph:Math.random()*6.28,sp:20+Math.random()*40})}
+const scenes=[...document.querySelectorAll('.scene')];
+function render(t){
+ // background
+ const g=cx.createRadialGradient(540+Math.sin(t/4)*300,300+Math.cos(t/5)*200,50,540,700,1700);
+ g.addColorStop(0,'#10503c');g.addColorStop(.5,'#083226');g.addColorStop(1,'#041a13');
+ cx.fillStyle=g;cx.fillRect(0,0,1080,1920);
+ sp.forEach(s=>{const y=(s.y-t*s.sp+3840)%1920;s.d.style.transform=`translate(${s.x+Math.sin(t+s.ph)*30}px,${y}px)`;s.d.style.opacity=.15+.5*Math.abs(Math.sin(t*.8+s.ph))});
+ scenes.forEach(sc=>{
+  const s=+sc.dataset.s,e=+sc.dataset.e,l=t-s,dur=e-s;
+  let o=0;if(l>=0&&l<dur)o=Math.min(cl(l/.4),cl((dur-l)/.4));
+  sc.style.opacity=o;sc.style.visibility=o>0?'visible':'hidden';
+  if(o>0){
+   sc.querySelectorAll('.it').forEach(it=>{const p=ease(cl((l-(+it.dataset.d))/.6));it.style.opacity=p;
+     let tr=`translateY(${(1-p)*50}px)`;if(it.classList.contains('pulse'))tr+=` scale(${1+.04*Math.sin(t*6)})`;it.style.transform=tr});
+   sc.querySelectorAll('.cu').forEach(c=>{const k=ease(cl((l-(+c.dataset.d))/1.5));c.textContent=Math.round(+c.dataset.to*k)});
+  }
+ });
+ document.getElementById('bar').style.width=(t/60*1080)+'px';
+}
+window.render=render;render(0);
+</script></body></html>
